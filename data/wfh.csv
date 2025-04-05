@@ -1,0 +1,345 @@
+﻿Rank,City,Remote workers as a percentage of all workers,Number of remote workers,Mean travel time to work for commuters (minutes)
+1,"Cary, North Carolina",0.41436604,40900,22.2
+2,"Frisco, Texas",0.39716221,46381,27.6
+3,"Bellevue, Washington",0.386466147,32045,23.1
+4,"Berkeley, California",0.363668442,21643,28.7
+5,"Seattle, Washington",0.360108659,165175,25.8
+6,"Arlington, Virginia",0.357841639,53843,26.6
+7,"Fremont, California",0.351592664,39339,27.1
+8,"Scottsdale, Arizona",0.340274283,43272,22.5
+9,"Carlsbad, California",0.338348604,18575,31.7
+10,"Washington, District of Columbia",0.337642368,126259,30.1
+11,"Allen, Texas",0.331646678,18942,27.4
+12,"Highlands Ranch, Colorado",0.331552719,18496,25
+13,"Boulder, Colorado",0.325327363,19180,18.1
+14,"San Francisco, California",0.325279837,151314,29.5
+15,"Sandy Springs, Georgia",0.321087471,19936,27
+16,"Alexandria, Virginia",0.309455322,30015,28.7
+17,"Charlotte, North Carolina",0.30876056,152076,24.1
+18,"Oakland, California",0.307192244,70598,29.6
+19,"Austin, Texas",0.307126387,181680,22.4
+20,"Cambridge, Massachusetts",0.301377891,21085,24.3
+21,"Atlanta, Georgia",0.297571738,82142,26.9
+22,"Sunnyvale, California",0.296772136,26056,22.1
+23,"Plano, Texas",0.293660635,46416,24.5
+24,"Irvine, California",0.286071582,44608,24.4
+25,"Burbank, California",0.285828723,15343,23.5
+26,"Portland, Oregon",0.285780296,101430,23.7
+27,"Centennial, Colorado",0.28256182,16249,24.4
+28,"Santa Clara, California",0.282560137,19734,20.9
+29,"Longmont, Colorado",0.275770832,15634,24.5
+30,"San Mateo, California",0.275191947,14982,25.7
+31,"Round Rock, Texas",0.272477248,17635,23.6
+32,"Denver, Colorado",0.271543226,115001,24.9
+33,"Arvada, Colorado",0.270877264,18755,25.9
+34,"Riverview, Florida",0.270175149,16351,33.2
+35,"Overland Park, Kansas",0.269161211,29766,19.4
+36,"Naperville, Illinois",0.267998836,20265,28.6
+37,"Ann Arbor, Michigan",0.266237164,16282,21.1
+38,"Chandler, Arizona",0.265976876,40924,22.8
+39,"Gilbert town, Arizona",0.261943848,37338,26
+40,"The Woodlands, Texas",0.260407594,13455,27.1
+41,"Hillsboro, Oregon",0.253620036,16324,22.4
+42,"Pasadena, California",0.253298826,19868,25.4
+43,"Thousand Oaks, California",0.253125154,15369,25.3
+44,"Goodyear, Arizona",0.249185162,12844,26.7
+45,"Jersey, New Jersey",0.248857045,40498,37.4
+46,"Renton, Washington",0.248658503,14458,29.7
+47,"Bend, Oregon",0.248095255,14002,16.8
+48,"Raleigh, North Carolina",0.245093963,64845,21.9
+49,"McKinney, Texas",0.244812719,27255,26.1
+50,"Minneapolis, Minnesota",0.244018506,59021,22.1
+51,"Stamford, Connecticut",0.239089982,18759,28
+52,"Sugar Land, Texas",0.23893723,12851,28.5
+53,"Clearwater, Florida",0.238784559,12817,22.8
+54,"Richardson, Texas",0.237700763,15007,23.1
+55,"Westminster, Colorado",0.237110408,16326,25.9
+56,"Surprise, Arizona",0.236665789,16178,31.3
+57,"Elk Grove, California",0.23640016,18947,31.2
+58,"Olathe, Kansas",0.232883658,17453,19.9
+59,"Tempe, Arizona",0.23248301,25691,21.3
+60,"South Fulton, Georgia",0.230844377,12524,30.1
+61,"Pittsburgh, Pennsylvania",0.228968087,35888,21.6
+62,"Fishers, Indiana",0.226985745,12691,27.3
+63,"Carmel, Indiana",0.225252403,11200,25.7
+64,"Durham, North Carolina",0.22474635,36328,23
+65,"Carrollton, Texas",0.223717957,17184,23.5
+66,"Columbia, Maryland",0.221615721,12586,27.1
+67,"Nashville, Tennessee",0.220035412,85001,24.1
+68,"St. Petersburg, Florida",0.216582492,29118,26.3
+69,"Lakewood, Colorado",0.216528926,18995,26.3
+70,"Glendale, California",0.215748975,19094,26.4
+71,"Tampa, Florida",0.21278763,44286,25.2
+72,"Chicago, Illinois",0.211885705,288422,33.5
+73,"Costa Mesa, California",0.210700885,14039,20.2
+74,"Roseville, California",0.208891826,15491,28.6
+75,"Boston, Massachusetts",0.20858516,75823,30.5
+76,"Fort Lauderdale, Florida",0.208051117,20611,27.7
+77,"San Diego, California",0.207902775,152868,23
+78,"Charleston, South Carolina",0.207369293,18015,22.9
+79,"Richmond, Virginia",0.207096827,25388,20.7
+80,"Phoenix, Arizona",0.205439243,169934,24.9
+81,"San Jose, California",0.20459694,103141,26.6
+82,"Quincy, Massachusetts",0.203990943,12073,34.9
+83,"Huntington Beach, California",0.203554198,20927,28.5
+84,"Mesa, Arizona",0.203431507,51956,22.6
+85,"Madison, Wisconsin",0.202889927,31368,19.3
+86,"Fort Collins, Colorado",0.201712123,18756,19.1
+87,"Salt Lake, Utah",0.201392122,25519,19.9
+88,"Peoria, Arizona",0.200388756,18969,26.9
+89,"West Jordan, Utah",0.200298837,12869,23.3
+90,"Henderson, Nevada",0.199463908,30733,24
+91,"Los Angeles, California",0.197479562,384360,30.2
+92,"Meridian, Idaho",0.19466385,12717,22.2
+93,"Philadelphia, Pennsylvania",0.194188117,143519,31.5
+94,"Sacramento, California",0.194163051,49757,23.8
+95,"Thornton, Colorado",0.193107042,15935,28.6
+96,"Coral Springs, Florida",0.192739674,12716,29.6
+97,"Sterling Heights, Michigan",0.190868406,12027,25.7
+98,"Buckeye, Arizona",0.189741262,8360,32
+99,"Kansas, Missouri",0.189399234,49862,21.8
+100,"Lee's Summit, Missouri",0.18901129,9677,23
+101,"Colorado Springs, Colorado",0.188602782,48261,21.9
+102,"St. Paul, Minnesota",0.188344988,29896,20.4
+103,"Murrieta, California",0.187870098,10089,33.3
+104,"Wilmington, North Carolina",0.187434571,12533,19.3
+105,"Lewisville, Texas",0.184753146,13700,24.6
+106,"Irving, Texas",0.184485525,24610,23.7
+107,"Columbus, Ohio",0.182421819,88381,21.5
+108,"Torrance, California",0.182212334,12776,26.2
+109,"Spokane, Washington",0.178597638,20443,21
+110,"Oceanside, California",0.178055546,15470,26.7
+111,"Temecula, California",0.177804795,9360,37
+112,"Baltimore, Maryland",0.177361877,48227,28.8
+113,"Glendale, Arizona",0.176928217,22242,27.4
+114,"St. Louis, Missouri",0.175601204,26543,22.6
+115,"Miami, Florida",0.175446232,43131,29
+116,"Santa Clarita, California",0.172491252,19274,32
+117,"Orlando, Florida",0.172280228,30245,25.6
+118,"Jacksonville, Florida",0.172191768,84027,23.8
+119,"Boise, Idaho",0.171687695,22357,19.4
+120,"St. George, Utah",0.170214208,7533,16.9
+121,"Vancouver, Washington",0.169707166,16140,22.4
+122,"Brandon, Florida",0.166846104,10848,30.4
+123,"Providence, Rhode Island",0.166042186,15067,24.2
+124,"Tacoma, Washington",0.16505428,17880,26.5
+125,"Rio Rancho, New Mexico",0.164253706,8577,31.5
+126,"Dallas, Texas",0.16388542,110249,25.1
+127,"Aurora, Colorado",0.161555722,33912,27.9
+128,"New York, New York",0.16092035,634778,40.7
+129,"Chattanooga, Tennessee",0.160369384,14987,19.8
+130,"Orange, California",0.160190626,11832,28.1
+131,"College Station, Texas",0.160102269,9894,18.3
+132,"Lansing, Michigan",0.15999508,9105,18.7
+133,"Eugene, Oregon",0.158428877,14440,18.3
+134,"Everett, Washington",0.158270749,9083,26
+135,"West Palm Beach, Florida",0.157485796,9729,26.4
+136,"Aurora, Illinois",0.155646872,15113,27.6
+137,"Arlington, Texas",0.15492869,31948,26.5
+138,"Virginia Beach, Virginia",0.154814696,36727,23.1
+139,"Concord, California",0.154675732,9509,31.4
+140,"Pembroke Pines, Florida",0.154577154,12590,29.8
+141,"League, Texas",0.15429435,9189,29.1
+142,"Hialeah, Florida",0.153177547,16971,28.7
+143,"Fullerton, California",0.152957143,10707,30.5
+144,"Fort Worth, Texas",0.152501304,72190,26.9
+145,"Cincinnati, Ohio",0.151841118,24152,22.6
+146,"Rancho Cucamonga, California",0.151426055,12721,32.7
+147,"Omaha, Nebraska",0.150928149,38100,18.9
+148,"New Haven, Connecticut",0.150680547,9886,19.3
+149,"Gainesville, Florida",0.149962692,10049,18.4
+150,"Winston-Salem, North Carolina",0.14985134,16733,23.1
+151,"Long Beach, California",0.14905915,34015,29.4
+152,"San Buenaventura (Ventura), California",0.149033232,8494,23.9
+153,"Simi Valley, California",0.148863203,9376,26.2
+154,"Murfreesboro, Tennessee",0.148699936,13674,27.4
+155,"Rochester, Minnesota",0.147298584,9125,15.1
+156,"Pearland, Texas",0.147118466,9504,31
+157,"Provo, Utah",0.146649221,9751,17.8
+158,"Albuquerque, New Mexico",0.145788929,41245,22.7
+159,"Davie town, Florida",0.145026657,8079,27.3
+160,"Escondido, California",0.144997065,11364,29
+161,"McAllen, Texas",0.144990696,9116,22.7
+162,"Chico, California",0.144963568,7580,18.7
+163,"Spring Valley, Nevada",0.143246798,16228,22.2
+164,"Atascocita, Texas",0.142173667,7548,33.8
+165,"Vallejo, California",0.141784979,8199,35
+166,"Indianapolis (balance), Indiana",0.141661232,62781,24.6
+167,"New Orleans, Louisiana",0.141180713,23881,22.9
+168,"Salem, Oregon",0.138392046,11428,22.6
+169,"Cedar Rapids, Iowa",0.138336742,10147,18.1
+170,"Louisville/Jefferson County metro government (balance), Kentucky",0.137692958,43297,22.7
+171,"San Tan Valley, Arizona",0.136753941,7772,34.5
+172,"Greensboro, North Carolina",0.13672185,19986,20.6
+173,"San Antonio, Texas",0.13608275,97710,25.2
+174,"Enterprise, Nevada",0.136059116,16958,22.9
+175,"Athens-Clarke County unified government (balance), Georgia",0.135183164,8672,22.4
+176,"Topeka, Kansas",0.135122855,7435,17
+177,"Warren, Michigan",0.134879528,8828,26.3
+178,"Springfield, Illinois",0.134836337,6525,18.4
+179,"Des Moines, Iowa",0.134170221,15006,20.6
+180,"Huntsville, Alabama",0.134059738,15121,20.1
+181,"Hayward, California",0.134038576,10542,30
+182,"Denton, Texas",0.134032318,10866,26
+183,"Vacaville, California",0.134003199,5948,29.3
+184,"Tucson, Arizona",0.133685598,34383,21.8
+185,"Port St. Lucie, Florida",0.133392794,13909,28.5
+186,"Fairfield, California",0.133198424,7372,32.5
+187,"Cape Coral, Florida",0.132244426,13262,29.7
+188,"Manchester, New Hampshire",0.131443299,8772,23.9
+189,"Richmond, California",0.131206724,7087,33.5
+190,"Grand Rapids, Michigan",0.131162621,14401,19.4
+191,"Paradise, Nevada",0.130616221,11800,23.1
+192,"Gresham, Oregon",0.130546645,7814,25.6
+193,"Buffalo, New York",0.13040566,16938,21
+194,"Chula Vista, California",0.12956335,17376,29.8
+195,"Kent, Washington",0.128922965,8828,29.1
+196,"Metairie, Louisiana",0.128874837,9375,22
+197,"Conroe, Texas",0.128611408,6388,26
+198,"Garland, Texas",0.128455565,15664,30.2
+199,"Las Vegas, Nevada",0.128183134,39152,25.3
+200,"Davenport, Iowa",0.127853346,6542,19.7
+201,"Albany, New York",0.127309203,6092,22.1
+202,"Knoxville, Tennessee",0.126551541,13081,19.9
+203,"Peoria, Illinois",0.126168694,6275,18.9
+204,"Miami Gardens, Florida",0.126166835,6366,29.6
+205,"Grand Prairie, Texas",0.125826631,13376,28.8
+206,"Houston, Texas",0.124888159,142374,27.3
+207,"Antioch, California",0.124052552,6874,41.3
+208,"Spokane Valley, Washington",0.122968415,6416,19.8
+209,"Palm Bay, Florida",0.122807923,7136,26.2
+210,"Broken Arrow, Oklahoma",0.122199559,7309,21.8
+211,"Nampa, Idaho",0.122069481,7024,23.5
+212,"Savannah, Georgia",0.122058803,8606,21.2
+213,"West Covina, California",0.121744474,5745,32.2
+214,"Corona, California",0.121317288,9648,34.2
+215,"Syracuse, New York",0.121197687,7379,18.1
+216,"Little Rock, Arkansas",0.120962185,11762,19
+217,"Fresno, California",0.120871205,28525,22
+218,"Milwaukee, Wisconsin",0.120864409,32590,21.7
+219,"Lehigh Acres, Florida",0.120611743,7847,37
+220,"Cleveland, Ohio",0.120228734,18439,21.9
+221,"Waco, Texas",0.120143428,8142,17.6
+222,"Chesapeake, Virginia",0.120094746,15464,25.6
+223,"Hesperia, California",0.119813953,4508,42.1
+224,"Anchorage municipality, Alaska",0.118639566,17867,19.8
+225,"Lowell, Massachusetts",0.118479354,6364,28
+226,"Hollywood, Florida",0.118180313,9282,32.3
+227,"High Point, North Carolina",0.118177718,6288,22.5
+228,"Lexington-Fayette urban county, Kentucky",0.117135704,19417,21.1
+229,"Oklahoma, Oklahoma",0.117032781,40368,22.5
+230,"Sioux Falls, South Dakota",0.116703277,13282,17.1
+231,"Lincoln, Nebraska",0.116364537,18333,17.9
+232,"Anaheim, California",0.116340576,20455,27
+233,"Elgin, Illinois",0.116198374,6530,28.1
+234,"Columbus, Georgia",0.116093988,10430,20.5
+235,"Macon-Bibb County, Georgia",0.115333898,7347,23.2
+236,"Pompano Beach, Florida",0.115000656,6140,29.2
+237,"Detroit, Michigan",0.114936792,25103,25.1
+238,"Rochester, New York",0.114887664,10759,18.9
+239,"Garden Grove, California",0.114815534,10049,28
+240,"Lafayette, Louisiana",0.114320868,6597,19.5
+241,"Columbia, South Carolina",0.114045668,8226,19.4
+242,"Spring Hill, Florida",0.113843423,5773,31.3
+243,"Downey, California",0.113261449,6502,29.1
+244,"Akron, Ohio",0.111794325,9436,22.5
+245,"Clovis, California",0.111241198,6746,23.7
+246,"El Cajon, California",0.110975216,4809,26
+247,"Norman, Oklahoma",0.11017077,7303,23
+248,"Worcester, Massachusetts",0.10997435,11362,23.9
+249,"Fontana, California",0.109624514,11176,33.3
+250,"West Valley, Utah",0.107993839,7152,21.2
+251,"Clarksville, Tennessee",0.107915933,9258,26.3
+252,"Springfield, Missouri",0.107832231,8821,18.6
+253,"Tulsa, Oklahoma",0.107630106,21190,18.5
+254,"Memphis, Tennessee",0.107304976,30376,20.9
+255,"Santa Rosa, California",0.1070596,9736,21.9
+256,"Dearborn, Michigan",0.106148014,4508,21.3
+257,"Sparks, Nevada",0.106120026,5899,24.2
+258,"Independence, Missouri",0.105455903,5932,25.4
+259,"Lakeland, Florida",0.105413776,5820,22.9
+260,"Menifee, California",0.104868415,4726,37.4
+261,"Rockford, Illinois",0.104363713,6455,20.4
+262,"Palmdale, California",0.104168456,7277,45.5
+263,"Riverside, California",0.102804219,15984,29.8
+264,"Lancaster, California",0.101079712,6703,32.9
+265,"Ontario, California",0.10046981,8383,31.2
+266,"Columbia, Missouri",0.099277304,6374,17.6
+267,"Tyler, Texas",0.098621442,4972,19.9
+268,"Kansas, Kansas",0.097953436,7165,21
+269,"Inglewood, California",0.096667786,4894,28.5
+270,"Reno, Nevada",0.09660787,13884,20
+271,"Urban Honolulu, Hawaii",0.096526918,17390,21.9
+272,"Fort Wayne, Indiana",0.096126466,12423,20.3
+273,"Mesquite, Texas",0.095856533,7093,32.4
+274,"Pomona, California",0.094437544,6387,31.4
+275,"Hartford, Connecticut",0.093140888,5027,23.6
+276,"El Paso, Texas",0.09214217,27988,24.2
+277,"Pueblo, Colorado",0.09213229,3992,21.7
+278,"Jackson, Mississippi",0.091561127,5668,19.8
+279,"Edinburg, Texas",0.091294853,3679,26.2
+280,"Fargo, North Dakota",0.091056765,7119,15
+281,"Las Cruces, New Mexico",0.088870675,4554,19.7
+282,"Killeen, Texas",0.088804217,6689,24.6
+283,"Springfield, Massachusetts",0.088365153,5804,19.5
+284,"North Las Vegas, Nevada",0.087388778,11717,26.6
+285,"Joliet, Illinois",0.086774678,6245,30.3
+286,"Green Bay, Wisconsin",0.086292304,4355,17.5
+287,"Hampton, Virginia",0.085804454,5764,22.9
+288,"Dayton, Ohio",0.085499339,5171,20.6
+289,"Augusta-Richmond County consolidated government (balance), Georgia",0.084369078,7657,20.7
+290,"Tallahassee, Florida",0.083971226,9105,20.1
+291,"North Charleston, South Carolina",0.083929231,5223,24.8
+292,"Abilene, Texas",0.083416279,5196,14.7
+293,"Baton Rouge, Louisiana",0.081586293,8476,21.6
+294,"Stockton, California",0.081569545,11369,32.7
+295,"Lynn, Massachusetts",0.081553518,3975,31.7
+296,"Victorville, California",0.08144002,3943,38.2
+297,"Birmingham, Alabama",0.081294795,7248,20.9
+298,"Brockton, Massachusetts",0.081017613,4140,32.2
+299,"Mobile, Alabama",0.080694143,6696,24
+300,"Miramar, Florida",0.078370033,5787,30.2
+301,"Newport News, Virginia",0.078312462,7154,22.8
+302,"Moreno Valley, California",0.077522004,7786,35
+303,"Bakersfield, California",0.077142841,13312,22.6
+304,"Bridgeport, Connecticut",0.077135986,5100,28.1
+305,"Modesto, California",0.077106653,7302,28.5
+306,"Greeley, Colorado",0.077058252,4122,26.8
+307,"Oxnard, California",0.076512949,7448,25.3
+308,"Allentown, Pennsylvania",0.07524819,4707,25.2
+309,"Fayetteville, North Carolina",0.075207835,7572,18.8
+310,"Santa Ana, California",0.074873473,11347,24.3
+311,"Yonkers, New York",0.072191014,7081,36.4
+312,"Waterbury, Connecticut",0.071922111,3435,30.2
+313,"Norfolk, Virginia",0.071639095,9042,23.5
+314,"South Bend, Indiana",0.071375405,3548,20.8
+315,"Sunrise Manor, Nevada",0.071321546,6426,27.9
+316,"Shreveport, Louisiana",0.070682003,5383,18.4
+317,"Wichita, Kansas",0.070034104,13266,18.5
+318,"Brownsville, Texas",0.069949044,5285,21.3
+319,"East Los Angeles, California",0.069861633,3812,29.3
+320,"Rialto, California",0.069674228,3268,34
+321,"Laredo, Texas",0.069253649,7567,22.7
+322,"Pasadena, Texas",0.069105895,4125,26.2
+323,"Montgomery, Alabama",0.068489254,6020,19.7
+324,"Billings, Montana",0.065914425,4241,15.5
+325,"Newark, New Jersey",0.064680138,8409,31.4
+326,"Santa Maria, California",0.064153686,3089,20.6
+327,"Amarillo, Texas",0.063430421,6272,18.6
+328,"Lubbock, Texas",0.062886946,8380,16.4
+329,"Jurupa Valley, California",0.062390175,3231,32.2
+330,"New Bedford, Massachusetts",0.058869362,2720,23.4
+331,"Wichita Falls, Texas",0.058788797,2987,15.3
+332,"Evansville, Indiana",0.057610328,3338,18.7
+333,"Elizabeth, New Jersey",0.057016696,3538,27.9
+334,"Toledo, Ohio",0.056829973,6627,20.6
+335,"Visalia, California",0.05548653,3662,22.4
+336,"San Bernardino, California",0.055283934,5371,28.1
+337,"Midland, Texas",0.05518467,3571,20.1
+338,"Salinas, California",0.049953501,3384,27.9
+339,"Corpus Christi, Texas",0.047461245,7204,19.7
+340,"Paterson, New Jersey",0.04613217,3045,23.4
+341,"Tuscaloosa, Alabama",0.041313372,2100,17.9
+342,"El Monte, California",0.039772488,1888,27.9
+343,"Odessa, Texas",0.037524072,2046,23.4
+344,"Beaumont, Texas",0.036670925,1751,23.1
