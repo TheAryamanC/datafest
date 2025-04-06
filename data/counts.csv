@@ -1,0 +1,221 @@
+qyear,market,size
+Q1 2020,Atlanta,303
+Q1 2020,Austin,201
+Q1 2020,Baltimore,169
+Q1 2020,Boston,323
+Q1 2020,Houston,607
+Q1 2020,Los Angeles,674
+Q1 2020,Philadelphia,267
+Q1 2020,Phoenix,253
+Q1 2020,San Diego,256
+Q1 2020,San Francisco,151
+Q1 2020,Seattle,185
+Q1 2020,Tampa,161
+Q1 2021,Atlanta,240
+Q1 2021,Austin,121
+Q1 2021,Baltimore,140
+Q1 2021,Boston,235
+Q1 2021,Houston,395
+Q1 2021,Los Angeles,377
+Q1 2021,Philadelphia,92
+Q1 2021,Phoenix,228
+Q1 2021,San Diego,177
+Q1 2021,Seattle,150
+Q1 2021,Tampa,135
+Q1 2022,Atlanta,309
+Q1 2022,Austin,185
+Q1 2022,Baltimore,145
+Q1 2022,Boston,312
+Q1 2022,Houston,505
+Q1 2022,Los Angeles,561
+Q1 2022,Nashville,109
+Q1 2022,Philadelphia,169
+Q1 2022,Phoenix,306
+Q1 2022,San Diego,296
+Q1 2022,San Francisco,108
+Q1 2022,Seattle,195
+Q1 2022,Tampa,210
+Q1 2023,Atlanta,223
+Q1 2023,Austin,143
+Q1 2023,Baltimore,103
+Q1 2023,Boston,246
+Q1 2023,Houston,408
+Q1 2023,Los Angeles,537
+Q1 2023,Nashville,98
+Q1 2023,Philadelphia,127
+Q1 2023,Phoenix,260
+Q1 2023,San Diego,181
+Q1 2023,Seattle,140
+Q1 2023,Tampa,163
+Q1 2024,Atlanta,271
+Q1 2024,Austin,174
+Q1 2024,Baltimore,127
+Q1 2024,Boston,274
+Q1 2024,Houston,342
+Q1 2024,Los Angeles,557
+Q1 2024,Nashville,106
+Q1 2024,Philadelphia,136
+Q1 2024,Phoenix,261
+Q1 2024,San Diego,220
+Q1 2024,Seattle,159
+Q1 2024,Tampa,205
+Q2 2020,Atlanta,182
+Q2 2020,Austin,126
+Q2 2020,Baltimore,93
+Q2 2020,Boston,190
+Q2 2020,Houston,501
+Q2 2020,Los Angeles,342
+Q2 2020,Philadelphia,121
+Q2 2020,Phoenix,164
+Q2 2020,San Diego,147
+Q2 2020,Seattle,128
+Q2 2020,Tampa,111
+Q2 2021,Atlanta,242
+Q2 2021,Austin,238
+Q2 2021,Baltimore,152
+Q2 2021,Boston,295
+Q2 2021,Houston,606
+Q2 2021,Los Angeles,510
+Q2 2021,Philadelphia,147
+Q2 2021,Phoenix,283
+Q2 2021,San Diego,265
+Q2 2021,Seattle,195
+Q2 2021,Tampa,170
+Q2 2022,Atlanta,263
+Q2 2022,Austin,142
+Q2 2022,Baltimore,140
+Q2 2022,Boston,194
+Q2 2022,Houston,380
+Q2 2022,Los Angeles,406
+Q2 2022,Nashville,95
+Q2 2022,Philadelphia,116
+Q2 2022,Phoenix,218
+Q2 2022,San Diego,173
+Q2 2022,San Francisco,87
+Q2 2022,Seattle,130
+Q2 2022,Tampa,148
+Q2 2023,Atlanta,257
+Q2 2023,Austin,163
+Q2 2023,Baltimore,126
+Q2 2023,Boston,281
+Q2 2023,Houston,561
+Q2 2023,Los Angeles,523
+Q2 2023,Nashville,88
+Q2 2023,Phoenix,296
+Q2 2023,San Diego,216
+Q2 2023,San Francisco,121
+Q2 2023,Seattle,181
+Q2 2023,Tampa,155
+Q2 2024,Atlanta,252
+Q2 2024,Austin,168
+Q2 2024,Baltimore,118
+Q2 2024,Boston,240
+Q2 2024,Houston,504
+Q2 2024,Los Angeles,567
+Q2 2024,Nashville,93
+Q2 2024,Philadelphia,154
+Q2 2024,Phoenix,272
+Q2 2024,San Diego,192
+Q2 2024,Seattle,189
+Q2 2024,Tampa,176
+Q3 2020,Atlanta,197
+Q3 2020,Austin,98
+Q3 2020,Baltimore,110
+Q3 2020,Boston,249
+Q3 2020,Houston,484
+Q3 2020,Los Angeles,361
+Q3 2020,Phoenix,204
+Q3 2020,San Diego,158
+Q3 2020,Tampa,171
+Q3 2021,Atlanta,349
+Q3 2021,Austin,191
+Q3 2021,Baltimore,174
+Q3 2021,Boston,354
+Q3 2021,Houston,654
+Q3 2021,Los Angeles,534
+Q3 2021,Philadelphia,173
+Q3 2021,Phoenix,345
+Q3 2021,San Diego,263
+Q3 2021,San Francisco,147
+Q3 2021,Seattle,203
+Q3 2021,Tampa,180
+Q3 2022,Atlanta,280
+Q3 2022,Austin,229
+Q3 2022,Baltimore,150
+Q3 2022,Boston,294
+Q3 2022,Houston,555
+Q3 2022,Los Angeles,605
+Q3 2022,Nashville,99
+Q3 2022,Philadelphia,165
+Q3 2022,Phoenix,274
+Q3 2022,San Diego,247
+Q3 2022,Seattle,203
+Q3 2022,Tampa,189
+Q3 2023,Atlanta,297
+Q3 2023,Austin,153
+Q3 2023,Baltimore,141
+Q3 2023,Boston,271
+Q3 2023,Houston,487
+Q3 2023,Los Angeles,632
+Q3 2023,Nashville,124
+Q3 2023,Philadelphia,141
+Q3 2023,San Diego,209
+Q3 2023,Seattle,168
+Q3 2023,Tampa,185
+Q3 2024,Atlanta,276
+Q3 2024,Austin,177
+Q3 2024,Baltimore,150
+Q3 2024,Boston,270
+Q3 2024,Houston,551
+Q3 2024,Los Angeles,586
+Q3 2024,Phoenix,261
+Q3 2024,San Diego,245
+Q3 2024,Seattle,214
+Q3 2024,Tampa,194
+Q4 2020,Atlanta,180
+Q4 2020,Austin,98
+Q4 2020,Baltimore,135
+Q4 2020,Boston,204
+Q4 2020,Houston,356
+Q4 2020,Los Angeles,401
+Q4 2020,Philadelphia,97
+Q4 2020,Phoenix,197
+Q4 2020,San Diego,157
+Q4 2020,Seattle,127
+Q4 2021,Atlanta,278
+Q4 2021,Austin,218
+Q4 2021,Baltimore,156
+Q4 2021,Boston,338
+Q4 2021,Houston,598
+Q4 2021,Los Angeles,625
+Q4 2021,Philadelphia,197
+Q4 2021,Phoenix,246
+Q4 2021,San Diego,283
+Q4 2021,Seattle,218
+Q4 2021,Tampa,196
+Q4 2022,Atlanta,243
+Q4 2022,Austin,167
+Q4 2022,Baltimore,146
+Q4 2022,Boston,321
+Q4 2022,Houston,463
+Q4 2022,Los Angeles,555
+Q4 2022,Nashville,75
+Q4 2022,Philadelphia,148
+Q4 2022,Phoenix,264
+Q4 2022,San Diego,205
+Q4 2022,San Francisco,112
+Q4 2022,Seattle,155
+Q4 2022,Tampa,142
+Q4 2023,Atlanta,272
+Q4 2023,Austin,148
+Q4 2023,Baltimore,139
+Q4 2023,Boston,282
+Q4 2023,Houston,409
+Q4 2023,Los Angeles,499
+Q4 2023,Nashville,79
+Q4 2023,Philadelphia,138
+Q4 2023,Phoenix,227
+Q4 2023,San Diego,231
+Q4 2023,San Francisco,115
+Q4 2023,Seattle,168
+Q4 2023,Tampa,224
