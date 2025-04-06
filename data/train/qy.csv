@@ -1,166 +1,588 @@
 qyear,market
-Q3 2020,Austin
-Q3 2022,Philadelphia
-Q3 2020,Los Angeles
-Q2 2024,Atlanta
-Q2 2023,Atlanta
-Q4 2022,Nashville
-Q3 2023,Seattle
-Q2 2023,Baltimore
-Q2 2022,Baltimore
-Q1 2024,Tampa
-Q3 2023,Atlanta
-Q3 2021,Houston
-Q3 2020,Houston
-Q3 2020,Tampa
-Q1 2021,Baltimore
-Q4 2020,Seattle
-Q1 2021,Seattle
-Q1 2024,Phoenix
-Q4 2021,Philadelphia
-Q1 2024,Philadelphia
-Q2 2022,Seattle
-Q1 2024,Los Angeles
-Q3 2023,Philadelphia
-Q3 2023,Baltimore
-Q2 2022,Phoenix
-Q3 2020,Atlanta
-Q1 2023,Nashville
-Q1 2021,Los Angeles
-Q1 2020,Los Angeles
-Q3 2023,Tampa
-Q2 2023,Houston
-Q1 2024,Atlanta
-Q4 2020,Houston
-Q2 2020,Philadelphia
-Q2 2020,Tampa
-Q4 2022,Atlanta
-Q2 2024,Philadelphia
-Q1 2024,Nashville
-Q2 2024,Boston
-Q3 2023,Boston
-Q3 2021,Baltimore
-Q4 2022,Phoenix
-Q2 2023,Tampa
-Q4 2021,Austin
-Q2 2022,Tampa
-Q4 2023,Los Angeles
-Q1 2021,Atlanta
-Q3 2022,Los Angeles
-Q3 2020,Boston
-Q4 2023,Seattle
-Q4 2022,Philadelphia
-Q3 2024,Seattle
-Q2 2024,Tampa
-Q2 2021,Tampa
-Q3 2022,Boston
-Q4 2023,Houston
-Q1 2021,Austin
-Q4 2022,Austin
-Q2 2022,Atlanta
-Q2 2024,Los Angeles
-Q3 2022,Phoenix
-Q4 2022,Baltimore
-Q1 2023,San Diego
-Q4 2023,Philadelphia
-Q2 2023,San Diego
-Q1 2023,Atlanta
-Q4 2022,Seattle
-Q4 2023,Baltimore
-Q3 2024,San Diego
-Q4 2023,Boston
-Q2 2021,Houston
-Q4 2023,San Francisco
-Q3 2023,Nashville
-Q4 2021,San Diego
-Q3 2024,Phoenix
-Q1 2020,Baltimore
-Q3 2024,Houston
-Q1 2020,Philadelphia
-Q4 2021,Baltimore
-Q3 2024,Tampa
-Q2 2021,Philadelphia
-Q2 2024,Nashville
-Q2 2020,Los Angeles
-Q1 2023,Seattle
-Q2 2021,Boston
-Q2 2022,San Francisco
-Q3 2023,San Diego
-Q2 2022,Los Angeles
-Q3 2022,Tampa
-Q1 2020,Seattle
-Q1 2022,San Diego
-Q3 2021,San Diego
-Q2 2022,Austin
-Q4 2020,Atlanta
-Q2 2023,Los Angeles
-Q3 2020,Phoenix
-Q1 2022,Atlanta
-Q3 2020,San Diego
-Q1 2020,San Francisco
-Q4 2021,Los Angeles
-Q2 2023,San Francisco
-Q3 2023,Austin
-Q3 2024,Los Angeles
-Q3 2021,Phoenix
-Q2 2024,Houston
-Q4 2022,Tampa
-Q2 2020,Houston
-Q1 2021,Boston
-Q1 2023,Los Angeles
-Q4 2020,San Diego
-Q2 2024,Baltimore
-Q2 2021,Seattle
-Q1 2024,Houston
-Q1 2022,Boston
-Q2 2021,Los Angeles
-Q1 2023,Philadelphia
-Q1 2022,Austin
-Q1 2020,Boston
-Q4 2021,Houston
-Q1 2024,Austin
-Q3 2022,San Diego
-Q3 2021,Boston
-Q4 2023,Austin
-Q1 2022,Philadelphia
-Q3 2020,Baltimore
-Q4 2020,Baltimore
-Q2 2024,Phoenix
-Q4 2021,Tampa
-Q1 2020,San Diego
-Q2 2020,Atlanta
-Q3 2021,Atlanta
-Q1 2020,Austin
+Q4 2022,Raleigh/Durham
 Q1 2024,San Diego
-Q1 2021,Tampa
+Q4 2021,South Bay/San Jose
+Q3 2024,South Bay/San Jose
+Q3 2021,Boston
+Q1 2019,Chicago
 Q2 2020,Austin
-Q2 2020,Boston
-Q1 2020,Phoenix
+Q4 2023,Charlotte
+Q4 2018,Washington D.C.
 Q4 2023,San Diego
-Q3 2022,Austin
-Q2 2022,Houston
-Q2 2023,Austin
-Q2 2020,San Diego
-Q1 2024,Baltimore
-Q3 2022,Baltimore
-Q3 2023,Los Angeles
-Q3 2023,Houston
-Q3 2021,Tampa
-Q3 2022,Nashville
-Q2 2023,Nashville
-Q1 2021,San Diego
-Q4 2020,Los Angeles
-Q1 2022,Baltimore
-Q3 2021,Philadelphia
-Q2 2021,Atlanta
-Q4 2022,San Francisco
-Q3 2021,Austin
-Q3 2022,Houston
-Q4 2021,Seattle
+Q1 2023,Northern Virginia
+Q4 2022,Baltimore
+Q3 2024,San Francisco
+Q1 2018,Northern New Jersey
+Q2 2019,Northern Virginia
+Q1 2022,Boston
+Q1 2020,South Bay/San Jose
+Q2 2024,Denver
+Q4 2022,Houston
+Q2 2019,Chicago Suburbs
+Q1 2021,Salt Lake City
+Q1 2018,Philadelphia
+Q3 2020,Atlanta
+Q1 2023,Tampa
+Q4 2021,San Francisco
+Q2 2023,Chicago
+Q1 2021,Orange County
+Q3 2019,Charlotte
+Q4 2019,Chicago Suburbs
+Q3 2018,Chicago
+Q2 2024,Philadelphia
+Q3 2020,Denver
+Q1 2019,Orange County
+Q4 2019,Manhattan
+Q4 2020,Denver
+Q2 2023,San Francisco
+Q2 2019,Orange County
+Q3 2019,Manhattan
+Q4 2019,Seattle
+Q3 2023,Manhattan
+Q1 2018,Los Angeles
+Q2 2018,Los Angeles
+Q1 2021,Austin
+Q4 2019,Austin
+Q3 2023,Detroit
+Q1 2023,Baltimore
+Q3 2023,Charlotte
+Q2 2021,Detroit
+Q2 2019,Seattle
+Q2 2024,Chicago
 Q2 2021,San Diego
-Q3 2021,Los Angeles
-Q4 2022,San Diego
-Q3 2021,San Francisco
-Q2 2021,Austin
-Q3 2022,Atlanta
+Q4 2018,Los Angeles
+Q4 2023,Seattle
+Q2 2023,Chicago Suburbs
+Q2 2023,Seattle
+Q4 2020,Dallas/Ft Worth
+Q1 2023,Washington D.C.
+Q4 2019,Northern New Jersey
+Q1 2022,Chicago
+Q4 2023,Chicago
+Q3 2021,Philadelphia
+Q1 2019,Baltimore
+Q2 2021,Salt Lake City
+Q3 2024,Nashville
+Q3 2018,South Bay/San Jose
+Q2 2020,South Bay/San Jose
+Q4 2021,Philadelphia
+Q1 2022,Atlanta
+Q2 2020,Manhattan
+Q1 2021,Denver
+Q3 2020,Seattle
+Q2 2024,Detroit
+Q2 2021,Northern Virginia
+Q2 2022,Houston
+Q2 2021,Denver
+Q3 2022,Detroit
+Q1 2020,Charlotte
+Q3 2019,South Bay/San Jose
+Q3 2022,Orange County
+Q3 2021,Nashville
+Q1 2021,Charlotte
+Q4 2022,Los Angeles
+Q2 2023,Nashville
+Q4 2018,South Florida
+Q1 2019,Atlanta
+Q1 2019,South Florida
+Q4 2022,Chicago Suburbs
+Q2 2023,South Bay/San Jose
 Q1 2023,Austin
+Q4 2018,Baltimore
+Q4 2018,Northern New Jersey
+Q3 2024,Salt Lake City
+Q4 2021,Nashville
+Q1 2023,Salt Lake City
+Q3 2018,Denver
+Q1 2020,San Francisco
+Q3 2018,Southern Maryland
+Q2 2019,Tampa
+Q1 2018,Detroit
+Q4 2020,Detroit
+Q4 2018,Charlotte
+Q4 2022,Philadelphia
+Q1 2024,Chicago
+Q3 2021,Denver
+Q4 2020,South Bay/San Jose
+Q2 2021,Boston
+Q2 2023,Tampa
+Q1 2018,Chicago
+Q1 2024,Seattle
+Q4 2021,Phoenix
+Q4 2018,Chicago
+Q3 2020,Phoenix
+Q2 2020,Atlanta
+Q2 2023,Austin
+Q4 2021,San Diego
+Q3 2020,Northern Virginia
+Q1 2019,Detroit
+Q4 2020,Charlotte
+Q2 2023,Dallas/Ft Worth
+Q4 2022,San Diego
+Q1 2023,Philadelphia
+Q1 2020,Detroit
+Q1 2022,Denver
+Q1 2019,Houston
+Q1 2018,Charlotte
+Q1 2019,Charlotte
+Q4 2018,Denver
+Q2 2020,Raleigh/Durham
+Q3 2022,San Francisco
+Q1 2021,Manhattan
+Q4 2019,San Diego
+Q3 2024,Houston
+Q2 2019,Charlotte
+Q2 2024,San Francisco
+Q3 2019,Philadelphia
+Q4 2021,Manhattan
+Q2 2023,Phoenix
+Q3 2024,Dallas/Ft Worth
+Q4 2023,Austin
+Q3 2021,South Florida
+Q3 2018,Tampa
+Q1 2018,Manhattan
+Q1 2024,Manhattan
+Q3 2020,San Francisco
+Q3 2022,Nashville
+Q4 2021,Orange County
+Q2 2019,Washington D.C.
+Q2 2023,Southern Maryland
+Q2 2022,Northern New Jersey
+Q1 2023,Denver
+Q3 2022,Philadelphia
+Q2 2021,Northern New Jersey
+Q1 2024,Southern Maryland
+Q4 2022,Salt Lake City
+Q2 2024,Raleigh/Durham
+Q1 2020,Salt Lake City
+Q2 2021,San Francisco
+Q4 2021,Houston
+Q3 2023,Salt Lake City
+Q1 2019,Nashville
+Q1 2022,Philadelphia
+Q3 2023,Orange County
+Q3 2018,Washington D.C.
+Q4 2018,Tampa
+Q2 2019,Phoenix
+Q3 2023,Baltimore
+Q3 2020,Salt Lake City
+Q2 2023,South Florida
+Q1 2024,Phoenix
+Q2 2018,Philadelphia
+Q4 2020,Salt Lake City
+Q3 2018,Salt Lake City
+Q4 2020,Washington D.C.
+Q4 2019,Orange County
+Q4 2018,Detroit
+Q3 2022,Los Angeles
+Q1 2023,Manhattan
+Q4 2022,Denver
+Q2 2020,Los Angeles
+Q4 2022,Southern Maryland
+Q3 2021,Southern Maryland
+Q2 2021,Orange County
+Q3 2018,Seattle
+Q4 2020,Orange County
+Q1 2021,Northern Virginia
+Q1 2019,Seattle
+Q1 2023,Los Angeles
+Q3 2019,Austin
+Q3 2022,Dallas/Ft Worth
+Q1 2021,Houston
+Q4 2019,Nashville
+Q1 2022,Manhattan
+Q2 2024,Austin
+Q1 2024,Boston
+Q2 2022,Washington D.C.
+Q1 2021,Seattle
+Q3 2024,Charlotte
+Q2 2024,Baltimore
+Q1 2024,Philadelphia
+Q3 2018,Chicago Suburbs
+Q2 2022,South Bay/San Jose
+Q3 2023,Northern New Jersey
+Q1 2022,Southern Maryland
+Q4 2018,Salt Lake City
+Q1 2018,Chicago Suburbs
+Q2 2020,Chicago Suburbs
+Q3 2024,Tampa
+Q2 2019,Chicago
+Q3 2022,Atlanta
+Q2 2024,Seattle
+Q2 2024,Chicago Suburbs
+Q1 2020,Atlanta
+Q4 2018,San Francisco
+Q2 2019,Atlanta
+Q4 2021,Salt Lake City
+Q4 2019,Chicago
+Q2 2018,Atlanta
+Q3 2023,Boston
+Q2 2020,Seattle
+Q3 2020,South Bay/San Jose
+Q1 2018,Baltimore
+Q4 2023,Manhattan
+Q3 2022,Austin
+Q2 2018,Northern New Jersey
+Q2 2023,Manhattan
+Q1 2019,Philadelphia
+Q4 2022,South Florida
+Q3 2018,Orange County
+Q2 2018,San Francisco
+Q1 2018,Phoenix
+Q1 2023,Seattle
+Q2 2018,South Florida
+Q2 2021,Baltimore
+Q2 2024,Atlanta
+Q3 2019,Houston
+Q2 2024,Salt Lake City
+Q2 2018,South Bay/San Jose
+Q4 2021,Boston
+Q3 2024,Detroit
+Q2 2022,Detroit
+Q2 2020,San Francisco
+Q4 2022,Austin
+Q3 2024,Seattle
+Q3 2024,Chicago
+Q4 2023,Salt Lake City
+Q1 2021,Chicago Suburbs
+Q2 2018,Houston
+Q2 2019,Southern Maryland
+Q2 2022,Phoenix
+Q3 2018,Raleigh/Durham
+Q2 2021,Austin
+Q3 2022,Washington D.C.
+Q4 2018,Northern Virginia
+Q1 2021,Raleigh/Durham
+Q1 2021,Washington D.C.
+Q1 2023,Nashville
+Q4 2023,San Francisco
+Q1 2021,South Florida
+Q1 2019,Dallas/Ft Worth
+Q1 2021,Phoenix
+Q2 2024,Phoenix
+Q2 2023,Northern New Jersey
+Q3 2021,Chicago
+Q2 2018,Austin
+Q2 2019,Manhattan
+Q2 2018,Phoenix
+Q2 2019,Northern New Jersey
+Q2 2023,Philadelphia
+Q2 2022,South Florida
+Q3 2019,Chicago Suburbs
+Q3 2024,Austin
+Q4 2022,Tampa
+Q4 2020,Chicago Suburbs
+Q2 2023,Boston
+Q2 2019,Philadelphia
+Q1 2022,Chicago Suburbs
+Q4 2022,Atlanta
+Q3 2018,Atlanta
+Q4 2020,Atlanta
+Q1 2023,Raleigh/Durham
+Q4 2020,Baltimore
+Q4 2020,Phoenix
+Q4 2022,Northern New Jersey
+Q4 2019,Detroit
+Q2 2019,Dallas/Ft Worth
+Q1 2020,South Florida
+Q3 2024,Raleigh/Durham
+Q2 2021,Chicago
+Q4 2019,South Bay/San Jose
+Q1 2020,Manhattan
+Q3 2022,Denver
+Q3 2022,Phoenix
+Q1 2021,Los Angeles
+Q3 2021,Washington D.C.
+Q4 2021,South Florida
+Q2 2023,Los Angeles
+Q1 2019,Austin
+Q2 2022,San Diego
+Q3 2021,Northern New Jersey
+Q3 2020,Orange County
+Q1 2021,Dallas/Ft Worth
+Q1 2022,Los Angeles
+Q4 2019,Phoenix
+Q1 2018,Austin
+Q4 2020,Philadelphia
+Q1 2018,Tampa
+Q1 2021,Baltimore
+Q2 2021,Phoenix
+Q1 2020,Northern Virginia
+Q3 2019,Phoenix
+Q1 2024,Houston
+Q3 2018,Charlotte
+Q1 2023,Southern Maryland
+Q3 2018,Los Angeles
+Q2 2018,Seattle
+Q4 2018,Houston
+Q3 2024,Manhattan
+Q3 2019,South Florida
+Q4 2020,Houston
+Q3 2018,Philadelphia
+Q2 2021,South Florida
+Q2 2023,Washington D.C.
+Q4 2020,Los Angeles
+Q3 2019,Boston
+Q3 2023,South Bay/San Jose
+Q1 2023,Chicago
+Q4 2023,Washington D.C.
+Q4 2018,Raleigh/Durham
+Q3 2018,Boston
+Q1 2022,Tampa
+Q3 2022,Charlotte
+Q4 2020,Chicago
+Q2 2018,Chicago
+Q3 2019,Chicago
+Q1 2022,Northern Virginia
+Q2 2024,Boston
+Q1 2024,Atlanta
+Q2 2020,Detroit
+Q3 2018,Austin
+Q4 2019,Southern Maryland
+Q1 2022,Dallas/Ft Worth
+Q1 2022,San Francisco
+Q1 2019,San Francisco
+Q2 2020,Northern New Jersey
+Q4 2023,Baltimore
+Q2 2022,Seattle
+Q2 2019,South Bay/San Jose
+Q1 2024,Denver
+Q2 2021,Houston
+Q3 2024,Northern New Jersey
+Q2 2019,Denver
+Q2 2018,Tampa
+Q2 2022,Dallas/Ft Worth
+Q3 2019,Seattle
+Q3 2020,Austin
+Q1 2023,Phoenix
+Q1 2023,San Francisco
+Q1 2023,Atlanta
+Q2 2018,Boston
+Q3 2021,Dallas/Ft Worth
+Q1 2024,Northern New Jersey
+Q2 2022,Chicago
+Q4 2019,South Florida
+Q4 2021,Baltimore
+Q1 2020,San Diego
+Q4 2019,Boston
+Q4 2021,Denver
+Q2 2018,Southern Maryland
+Q3 2024,South Florida
+Q1 2021,Nashville
+Q2 2021,Atlanta
+Q3 2019,Detroit
+Q4 2022,Northern Virginia
+Q1 2019,South Bay/San Jose
+Q2 2024,Northern New Jersey
+Q4 2023,Atlanta
+Q4 2023,Tampa
+Q2 2019,Raleigh/Durham
+Q3 2021,Chicago Suburbs
+Q3 2020,Los Angeles
+Q2 2020,Houston
+Q1 2019,Northern Virginia
+Q1 2021,Southern Maryland
+Q1 2018,South Bay/San Jose
+Q2 2018,Denver
+Q1 2023,South Bay/San Jose
+Q4 2023,Chicago Suburbs
+Q3 2021,Tampa
+Q1 2019,Boston
+Q1 2021,San Francisco
+Q1 2022,Salt Lake City
+Q2 2022,Los Angeles
+Q2 2018,Raleigh/Durham
+Q1 2018,Washington D.C.
+Q2 2020,Southern Maryland
+Q1 2019,Southern Maryland
+Q4 2020,San Francisco
+Q4 2021,Chicago Suburbs
+Q1 2019,Raleigh/Durham
+Q4 2021,Detroit
+Q4 2023,Los Angeles
+Q3 2022,Seattle
+Q3 2020,Nashville
+Q3 2022,South Florida
+Q1 2020,Chicago
+Q3 2018,Dallas/Ft Worth
+Q2 2024,Dallas/Ft Worth
+Q4 2020,Southern Maryland
+Q2 2022,Boston
+Q3 2019,Orange County
+Q3 2024,Washington D.C.
+Q2 2019,Baltimore
+Q3 2023,Chicago Suburbs
+Q3 2019,Tampa
+Q3 2018,Phoenix
+Q4 2020,San Diego
+Q2 2021,Nashville
+Q4 2020,Seattle
+Q2 2018,Orange County
+Q4 2020,Nashville
+Q2 2021,Chicago Suburbs
+Q1 2018,San Diego
+Q3 2018,Northern New Jersey
+Q2 2022,Chicago Suburbs
+Q1 2024,South Florida
+Q3 2019,Northern Virginia
+Q1 2022,San Diego
+Q3 2022,Northern New Jersey
+Q2 2018,Detroit
+Q4 2023,Boston
+Q4 2022,Chicago
+Q4 2021,Seattle
+Q3 2021,Manhattan
+Q4 2018,Southern Maryland
+Q2 2018,Washington D.C.
+Q2 2024,Washington D.C.
+Q3 2023,Philadelphia
+Q2 2021,Tampa
+Q1 2024,Detroit
+Q4 2020,Boston
+Q4 2023,Denver
+Q4 2018,Atlanta
+Q4 2018,Philadelphia
+Q3 2020,San Diego
+Q2 2020,Philadelphia
+Q4 2018,San Diego
+Q1 2018,Salt Lake City
+Q1 2023,South Florida
+Q2 2024,South Bay/San Jose
+Q4 2021,Southern Maryland
+Q3 2023,Northern Virginia
+Q1 2024,Baltimore
+Q2 2022,Denver
+Q1 2024,South Bay/San Jose
+Q3 2020,Chicago Suburbs
+Q4 2019,Salt Lake City
+Q2 2020,Chicago
+Q4 2018,Chicago Suburbs
+Q3 2020,Washington D.C.
+Q1 2022,Northern New Jersey
+Q2 2022,Raleigh/Durham
+Q4 2019,Washington D.C.
+Q3 2020,South Florida
+Q3 2023,San Diego
+Q3 2024,Southern Maryland
+Q1 2024,Raleigh/Durham
+Q1 2022,South Bay/San Jose
+Q3 2018,Houston
+Q4 2019,San Francisco
+Q3 2020,Manhattan
+Q1 2023,Dallas/Ft Worth
+Q4 2021,Charlotte
+Q1 2018,Houston
+Q2 2020,Denver
+Q1 2021,Detroit
+Q2 2018,Dallas/Ft Worth
+Q4 2023,Phoenix
+Q3 2023,Phoenix
+Q3 2022,Southern Maryland
+Q4 2022,Manhattan
+Q3 2022,Houston
+Q4 2022,Charlotte
+Q2 2022,Nashville
+Q1 2020,Philadelphia
+Q1 2020,Raleigh/Durham
+Q2 2020,Baltimore
+Q1 2023,Charlotte
+Q4 2022,Phoenix
+Q3 2021,San Diego
+Q4 2022,Detroit
+Q3 2020,Chicago
+Q3 2023,Nashville
+Q3 2019,Southern Maryland
+Q2 2019,San Diego
+Q2 2023,San Diego
+Q2 2022,Baltimore
+Q1 2023,Chicago Suburbs
+Q2 2021,Manhattan
+Q1 2024,Orange County
+Q3 2024,Chicago Suburbs
+Q2 2023,Atlanta
+Q2 2019,Los Angeles
+Q1 2021,Atlanta
+Q4 2019,Philadelphia
+Q4 2021,Northern New Jersey
+Q3 2018,Manhattan
+Q2 2020,Tampa
+Q4 2019,Houston
+Q1 2023,San Diego
+Q3 2024,Northern Virginia
+Q4 2022,Dallas/Ft Worth
+Q1 2023,Houston
+Q2 2023,Denver
+Q2 2024,Charlotte
+Q2 2020,Phoenix
+Q1 2022,Houston
+Q4 2021,Los Angeles
+Q1 2018,San Francisco
+Q4 2018,Dallas/Ft Worth
+Q4 2019,Tampa
+Q2 2020,San Diego
+Q3 2020,Dallas/Ft Worth
+Q2 2023,Raleigh/Durham
+Q1 2018,South Florida
+Q1 2024,San Francisco
+Q1 2020,Chicago Suburbs
+Q1 2018,Northern Virginia
+Q3 2020,Baltimore
+Q2 2021,Dallas/Ft Worth
+Q4 2018,Manhattan
+Q2 2022,Philadelphia
+Q1 2018,Southern Maryland
+Q3 2024,Denver
+Q1 2019,Northern New Jersey
+Q3 2021,Charlotte
+Q3 2021,San Francisco
+Q4 2022,Seattle
+Q3 2023,Houston
+Q3 2019,Raleigh/Durham
+Q2 2024,Houston
+Q1 2020,Nashville
+Q3 2022,Salt Lake City
+Q3 2019,San Diego
+Q4 2018,South Bay/San Jose
+Q3 2018,South Florida
+Q4 2018,Phoenix
+Q4 2019,Northern Virginia
+Q4 2022,Boston
+Q2 2020,Boston
+Q2 2018,Chicago Suburbs
+Q2 2021,Southern Maryland
+Q3 2021,Salt Lake City
+Q2 2021,Seattle
+Q3 2022,Manhattan
+Q2 2022,Atlanta
+Q1 2018,Dallas/Ft Worth
+Q2 2024,Orange County
+Q1 2022,South Florida
+Q1 2020,Washington D.C.
+Q3 2020,Northern New Jersey
+Q3 2021,Houston
+Q4 2022,Washington D.C.
+Q2 2018,Manhattan
+Q3 2024,Atlanta
+Q3 2023,Los Angeles
+Q2 2024,San Diego
+Q4 2020,Austin
+Q3 2020,Southern Maryland
+Q2 2019,Salt Lake City
+Q3 2020,Charlotte
+Q2 2023,Detroit
+Q2 2019,San Francisco
+Q2 2020,Northern Virginia
+Q1 2024,Charlotte
+Q2 2020,Salt Lake City
+Q2 2024,Nashville
+Q3 2021,Northern Virginia
+Q4 2022,South Bay/San Jose
+Q3 2024,Boston
+Q1 2022,Nashville
+Q1 2022,Washington D.C.
+Q4 2019,Dallas/Ft Worth
+Q4 2021,Raleigh/Durham
+Q4 2023,Nashville
+Q1 2020,Northern New Jersey
+Q2 2019,Boston
+Q1 2019,Denver

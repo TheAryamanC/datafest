@@ -1,233 +1,813 @@
 qyear,market,size
+Q1 2018,Atlanta,290
+Q1 2018,Austin,198
+Q1 2018,Baltimore,129
+Q1 2018,Boston,355
+Q1 2018,Charlotte,133
+Q1 2018,Chicago,220
+Q1 2018,Chicago Suburbs,227
+Q1 2018,Dallas/Ft Worth,562
+Q1 2018,Denver,357
+Q1 2018,Detroit,176
+Q1 2018,Houston,541
+Q1 2018,Los Angeles,599
+Q1 2018,Manhattan,717
+Q1 2018,Nashville,99
+Q1 2018,Northern New Jersey,141
+Q1 2018,Northern Virginia,248
+Q1 2018,Orange County,230
+Q1 2018,Philadelphia,205
+Q1 2018,Phoenix,233
+Q1 2018,Raleigh/Durham,67
+Q1 2018,Salt Lake City,72
+Q1 2018,San Diego,265
+Q1 2018,San Francisco,168
+Q1 2018,Seattle,265
+Q1 2018,South Bay/San Jose,190
+Q1 2018,South Florida,401
+Q1 2018,Southern Maryland,108
+Q1 2018,Tampa,179
+Q1 2018,Washington D.C.,180
+Q1 2019,Atlanta,335
+Q1 2019,Austin,217
+Q1 2019,Baltimore,162
+Q1 2019,Boston,345
+Q1 2019,Charlotte,128
+Q1 2019,Chicago,250
+Q1 2019,Chicago Suburbs,242
+Q1 2019,Dallas/Ft Worth,651
+Q1 2019,Denver,363
+Q1 2019,Detroit,165
+Q1 2019,Houston,762
+Q1 2019,Los Angeles,621
+Q1 2019,Manhattan,630
+Q1 2019,Nashville,93
+Q1 2019,Northern New Jersey,184
+Q1 2019,Northern Virginia,249
+Q1 2019,Orange County,265
+Q1 2019,Philadelphia,181
+Q1 2019,Phoenix,262
+Q1 2019,Raleigh/Durham,88
+Q1 2019,Salt Lake City,66
+Q1 2019,San Diego,222
+Q1 2019,San Francisco,162
+Q1 2019,Seattle,219
+Q1 2019,South Bay/San Jose,128
+Q1 2019,South Florida,395
+Q1 2019,Southern Maryland,116
+Q1 2019,Tampa,171
+Q1 2019,Washington D.C.,152
 Q1 2020,Atlanta,303
 Q1 2020,Austin,201
 Q1 2020,Baltimore,169
 Q1 2020,Boston,323
+Q1 2020,Charlotte,119
+Q1 2020,Chicago,253
+Q1 2020,Chicago Suburbs,222
+Q1 2020,Dallas/Ft Worth,584
+Q1 2020,Denver,290
+Q1 2020,Detroit,166
 Q1 2020,Houston,607
 Q1 2020,Los Angeles,674
+Q1 2020,Manhattan,654
+Q1 2020,Nashville,85
+Q1 2020,Northern New Jersey,172
+Q1 2020,Northern Virginia,279
+Q1 2020,Orange County,304
 Q1 2020,Philadelphia,267
 Q1 2020,Phoenix,253
+Q1 2020,Raleigh/Durham,88
+Q1 2020,Salt Lake City,57
 Q1 2020,San Diego,256
 Q1 2020,San Francisco,151
 Q1 2020,Seattle,185
+Q1 2020,South Bay/San Jose,145
+Q1 2020,South Florida,404
+Q1 2020,Southern Maryland,141
 Q1 2020,Tampa,161
+Q1 2020,Washington D.C.,172
 Q1 2021,Atlanta,240
 Q1 2021,Austin,121
 Q1 2021,Baltimore,140
 Q1 2021,Boston,235
+Q1 2021,Charlotte,91
+Q1 2021,Chicago,100
+Q1 2021,Chicago Suburbs,144
+Q1 2021,Dallas/Ft Worth,365
+Q1 2021,Denver,268
+Q1 2021,Detroit,99
 Q1 2021,Houston,395
 Q1 2021,Los Angeles,377
+Q1 2021,Manhattan,347
+Q1 2021,Nashville,78
+Q1 2021,Northern New Jersey,150
+Q1 2021,Northern Virginia,165
+Q1 2021,Orange County,192
 Q1 2021,Philadelphia,92
 Q1 2021,Phoenix,228
+Q1 2021,Raleigh/Durham,55
+Q1 2021,Salt Lake City,61
 Q1 2021,San Diego,177
+Q1 2021,San Francisco,38
 Q1 2021,Seattle,150
+Q1 2021,South Bay/San Jose,67
+Q1 2021,South Florida,372
+Q1 2021,Southern Maryland,77
 Q1 2021,Tampa,135
+Q1 2021,Washington D.C.,106
 Q1 2022,Atlanta,309
 Q1 2022,Austin,185
 Q1 2022,Baltimore,145
 Q1 2022,Boston,312
+Q1 2022,Charlotte,124
+Q1 2022,Chicago,176
+Q1 2022,Chicago Suburbs,214
+Q1 2022,Dallas/Ft Worth,492
+Q1 2022,Denver,344
+Q1 2022,Detroit,108
 Q1 2022,Houston,505
 Q1 2022,Los Angeles,561
+Q1 2022,Manhattan,636
 Q1 2022,Nashville,109
+Q1 2022,Northern New Jersey,221
+Q1 2022,Northern Virginia,195
+Q1 2022,Orange County,290
 Q1 2022,Philadelphia,169
 Q1 2022,Phoenix,306
+Q1 2022,Raleigh/Durham,102
+Q1 2022,Salt Lake City,72
 Q1 2022,San Diego,296
 Q1 2022,San Francisco,108
 Q1 2022,Seattle,195
+Q1 2022,South Bay/San Jose,121
+Q1 2022,South Florida,501
+Q1 2022,Southern Maryland,86
 Q1 2022,Tampa,210
+Q1 2022,Washington D.C.,145
 Q1 2023,Atlanta,223
 Q1 2023,Austin,143
 Q1 2023,Baltimore,103
 Q1 2023,Boston,246
+Q1 2023,Charlotte,139
+Q1 2023,Chicago,161
+Q1 2023,Chicago Suburbs,275
+Q1 2023,Dallas/Ft Worth,449
+Q1 2023,Denver,296
+Q1 2023,Detroit,109
 Q1 2023,Houston,408
 Q1 2023,Los Angeles,537
+Q1 2023,Manhattan,563
 Q1 2023,Nashville,98
+Q1 2023,Northern New Jersey,181
+Q1 2023,Northern Virginia,158
+Q1 2023,Orange County,213
 Q1 2023,Philadelphia,127
 Q1 2023,Phoenix,260
+Q1 2023,Raleigh/Durham,101
+Q1 2023,Salt Lake City,48
 Q1 2023,San Diego,181
+Q1 2023,San Francisco,108
 Q1 2023,Seattle,140
+Q1 2023,South Bay/San Jose,91
+Q1 2023,South Florida,384
+Q1 2023,Southern Maryland,89
 Q1 2023,Tampa,163
+Q1 2023,Washington D.C.,126
 Q1 2024,Atlanta,271
 Q1 2024,Austin,174
 Q1 2024,Baltimore,127
 Q1 2024,Boston,274
+Q1 2024,Charlotte,122
+Q1 2024,Chicago,156
+Q1 2024,Chicago Suburbs,234
+Q1 2024,Dallas/Ft Worth,450
+Q1 2024,Denver,272
+Q1 2024,Detroit,135
 Q1 2024,Houston,342
 Q1 2024,Los Angeles,557
+Q1 2024,Manhattan,697
 Q1 2024,Nashville,106
+Q1 2024,Northern New Jersey,223
+Q1 2024,Northern Virginia,214
+Q1 2024,Orange County,257
 Q1 2024,Philadelphia,136
 Q1 2024,Phoenix,261
+Q1 2024,Raleigh/Durham,77
+Q1 2024,Salt Lake City,55
 Q1 2024,San Diego,220
+Q1 2024,San Francisco,104
 Q1 2024,Seattle,159
+Q1 2024,South Bay/San Jose,79
+Q1 2024,South Florida,392
+Q1 2024,Southern Maryland,96
 Q1 2024,Tampa,205
+Q1 2024,Washington D.C.,120
+Q2 2018,Atlanta,333
+Q2 2018,Austin,207
+Q2 2018,Baltimore,169
+Q2 2018,Boston,424
+Q2 2018,Charlotte,134
+Q2 2018,Chicago,259
+Q2 2018,Chicago Suburbs,274
+Q2 2018,Dallas/Ft Worth,755
+Q2 2018,Denver,430
+Q2 2018,Detroit,173
+Q2 2018,Houston,766
+Q2 2018,Los Angeles,712
+Q2 2018,Manhattan,760
+Q2 2018,Nashville,58
+Q2 2018,Northern New Jersey,174
+Q2 2018,Northern Virginia,269
+Q2 2018,Orange County,292
+Q2 2018,Philadelphia,171
+Q2 2018,Phoenix,315
+Q2 2018,Raleigh/Durham,79
+Q2 2018,Salt Lake City,68
+Q2 2018,San Diego,302
+Q2 2018,San Francisco,225
+Q2 2018,Seattle,282
+Q2 2018,South Bay/San Jose,217
+Q2 2018,South Florida,457
+Q2 2018,Southern Maryland,129
+Q2 2018,Tampa,181
+Q2 2018,Washington D.C.,221
+Q2 2019,Atlanta,294
+Q2 2019,Austin,240
+Q2 2019,Baltimore,139
+Q2 2019,Boston,309
+Q2 2019,Charlotte,134
+Q2 2019,Chicago,235
+Q2 2019,Chicago Suburbs,225
+Q2 2019,Dallas/Ft Worth,784
+Q2 2019,Denver,359
+Q2 2019,Detroit,115
+Q2 2019,Houston,889
+Q2 2019,Los Angeles,650
+Q2 2019,Manhattan,712
+Q2 2019,Nashville,100
+Q2 2019,Northern New Jersey,200
+Q2 2019,Northern Virginia,281
+Q2 2019,Orange County,278
+Q2 2019,Philadelphia,181
+Q2 2019,Phoenix,357
+Q2 2019,Raleigh/Durham,88
+Q2 2019,Salt Lake City,66
+Q2 2019,San Diego,232
+Q2 2019,San Francisco,194
+Q2 2019,Seattle,210
+Q2 2019,South Bay/San Jose,160
+Q2 2019,South Florida,430
+Q2 2019,Southern Maryland,106
+Q2 2019,Tampa,150
+Q2 2019,Washington D.C.,137
 Q2 2020,Atlanta,182
 Q2 2020,Austin,126
 Q2 2020,Baltimore,93
 Q2 2020,Boston,190
+Q2 2020,Charlotte,78
+Q2 2020,Chicago,96
+Q2 2020,Chicago Suburbs,130
+Q2 2020,Dallas/Ft Worth,354
+Q2 2020,Denver,218
+Q2 2020,Detroit,68
 Q2 2020,Houston,501
 Q2 2020,Los Angeles,342
+Q2 2020,Manhattan,237
+Q2 2020,Nashville,53
+Q2 2020,Northern New Jersey,112
+Q2 2020,Northern Virginia,191
+Q2 2020,Orange County,166
 Q2 2020,Philadelphia,121
 Q2 2020,Phoenix,164
+Q2 2020,Raleigh/Durham,63
+Q2 2020,Salt Lake City,39
 Q2 2020,San Diego,147
+Q2 2020,San Francisco,71
 Q2 2020,Seattle,128
+Q2 2020,South Bay/San Jose,84
+Q2 2020,South Florida,245
+Q2 2020,Southern Maryland,91
 Q2 2020,Tampa,111
+Q2 2020,Washington D.C.,109
 Q2 2021,Atlanta,242
 Q2 2021,Austin,238
 Q2 2021,Baltimore,152
 Q2 2021,Boston,295
+Q2 2021,Charlotte,133
+Q2 2021,Chicago,162
+Q2 2021,Chicago Suburbs,254
+Q2 2021,Dallas/Ft Worth,473
+Q2 2021,Denver,339
+Q2 2021,Detroit,106
 Q2 2021,Houston,606
 Q2 2021,Los Angeles,510
+Q2 2021,Manhattan,510
+Q2 2021,Nashville,117
+Q2 2021,Northern New Jersey,190
+Q2 2021,Northern Virginia,234
+Q2 2021,Orange County,235
 Q2 2021,Philadelphia,147
 Q2 2021,Phoenix,283
+Q2 2021,Raleigh/Durham,68
+Q2 2021,Salt Lake City,55
 Q2 2021,San Diego,265
+Q2 2021,San Francisco,83
 Q2 2021,Seattle,195
+Q2 2021,South Bay/San Jose,79
+Q2 2021,South Florida,548
+Q2 2021,Southern Maryland,106
 Q2 2021,Tampa,170
+Q2 2021,Washington D.C.,96
 Q2 2022,Atlanta,263
 Q2 2022,Austin,142
 Q2 2022,Baltimore,140
 Q2 2022,Boston,194
+Q2 2022,Charlotte,105
+Q2 2022,Chicago,154
+Q2 2022,Chicago Suburbs,173
+Q2 2022,Dallas/Ft Worth,425
+Q2 2022,Denver,236
+Q2 2022,Detroit,94
 Q2 2022,Houston,380
 Q2 2022,Los Angeles,406
+Q2 2022,Manhattan,566
 Q2 2022,Nashville,95
+Q2 2022,Northern New Jersey,140
+Q2 2022,Northern Virginia,168
+Q2 2022,Orange County,297
 Q2 2022,Philadelphia,116
 Q2 2022,Phoenix,218
+Q2 2022,Raleigh/Durham,81
+Q2 2022,Salt Lake City,38
 Q2 2022,San Diego,173
 Q2 2022,San Francisco,87
 Q2 2022,Seattle,130
+Q2 2022,South Bay/San Jose,87
+Q2 2022,South Florida,335
+Q2 2022,Southern Maryland,69
 Q2 2022,Tampa,148
+Q2 2022,Washington D.C.,108
 Q2 2023,Atlanta,257
 Q2 2023,Austin,163
 Q2 2023,Baltimore,126
 Q2 2023,Boston,281
+Q2 2023,Charlotte,111
+Q2 2023,Chicago,148
+Q2 2023,Chicago Suburbs,240
+Q2 2023,Dallas/Ft Worth,484
+Q2 2023,Denver,362
+Q2 2023,Detroit,128
 Q2 2023,Houston,561
 Q2 2023,Los Angeles,523
+Q2 2023,Manhattan,611
 Q2 2023,Nashville,88
+Q2 2023,Northern New Jersey,172
+Q2 2023,Northern Virginia,205
+Q2 2023,Orange County,233
+Q2 2023,Philadelphia,149
 Q2 2023,Phoenix,296
+Q2 2023,Raleigh/Durham,88
+Q2 2023,Salt Lake City,85
 Q2 2023,San Diego,216
 Q2 2023,San Francisco,121
 Q2 2023,Seattle,181
+Q2 2023,South Bay/San Jose,93
+Q2 2023,South Florida,504
+Q2 2023,Southern Maryland,99
 Q2 2023,Tampa,155
+Q2 2023,Washington D.C.,162
 Q2 2024,Atlanta,252
 Q2 2024,Austin,168
 Q2 2024,Baltimore,118
 Q2 2024,Boston,240
+Q2 2024,Charlotte,131
+Q2 2024,Chicago,206
+Q2 2024,Chicago Suburbs,254
+Q2 2024,Dallas/Ft Worth,513
+Q2 2024,Denver,318
+Q2 2024,Detroit,114
 Q2 2024,Houston,504
 Q2 2024,Los Angeles,567
+Q2 2024,Manhattan,705
 Q2 2024,Nashville,93
+Q2 2024,Northern New Jersey,163
+Q2 2024,Northern Virginia,196
+Q2 2024,Orange County,292
 Q2 2024,Philadelphia,154
 Q2 2024,Phoenix,272
+Q2 2024,Raleigh/Durham,88
+Q2 2024,Salt Lake City,90
 Q2 2024,San Diego,192
+Q2 2024,San Francisco,125
 Q2 2024,Seattle,189
+Q2 2024,South Bay/San Jose,90
+Q2 2024,South Florida,393
+Q2 2024,Southern Maryland,88
 Q2 2024,Tampa,176
+Q2 2024,Washington D.C.,147
+Q3 2018,Atlanta,321
+Q3 2018,Austin,204
+Q3 2018,Baltimore,137
+Q3 2018,Boston,377
+Q3 2018,Charlotte,164
+Q3 2018,Chicago,216
+Q3 2018,Chicago Suburbs,200
+Q3 2018,Dallas/Ft Worth,684
+Q3 2018,Denver,337
+Q3 2018,Detroit,164
+Q3 2018,Houston,801
+Q3 2018,Los Angeles,603
+Q3 2018,Manhattan,731
+Q3 2018,Nashville,90
+Q3 2018,Northern New Jersey,182
+Q3 2018,Northern Virginia,246
+Q3 2018,Orange County,269
+Q3 2018,Philadelphia,186
+Q3 2018,Phoenix,291
+Q3 2018,Raleigh/Durham,84
+Q3 2018,Salt Lake City,50
+Q3 2018,San Diego,264
+Q3 2018,San Francisco,197
+Q3 2018,Seattle,237
+Q3 2018,South Bay/San Jose,214
+Q3 2018,South Florida,456
+Q3 2018,Southern Maryland,121
+Q3 2018,Tampa,169
+Q3 2018,Washington D.C.,184
+Q3 2019,Atlanta,345
+Q3 2019,Austin,223
+Q3 2019,Baltimore,140
+Q3 2019,Boston,325
+Q3 2019,Charlotte,121
+Q3 2019,Chicago,229
+Q3 2019,Chicago Suburbs,219
+Q3 2019,Dallas/Ft Worth,723
+Q3 2019,Denver,382
+Q3 2019,Detroit,105
+Q3 2019,Houston,926
+Q3 2019,Los Angeles,676
+Q3 2019,Manhattan,601
+Q3 2019,Nashville,79
+Q3 2019,Northern New Jersey,190
+Q3 2019,Northern Virginia,253
+Q3 2019,Orange County,294
+Q3 2019,Philadelphia,212
+Q3 2019,Phoenix,289
+Q3 2019,Raleigh/Durham,93
+Q3 2019,Salt Lake City,58
+Q3 2019,San Diego,269
+Q3 2019,San Francisco,213
+Q3 2019,Seattle,247
+Q3 2019,South Bay/San Jose,143
+Q3 2019,South Florida,426
+Q3 2019,Southern Maryland,94
+Q3 2019,Tampa,163
+Q3 2019,Washington D.C.,174
 Q3 2020,Atlanta,197
 Q3 2020,Austin,98
 Q3 2020,Baltimore,110
 Q3 2020,Boston,249
+Q3 2020,Charlotte,72
+Q3 2020,Chicago,100
+Q3 2020,Chicago Suburbs,144
+Q3 2020,Dallas/Ft Worth,380
+Q3 2020,Denver,196
+Q3 2020,Detroit,102
 Q3 2020,Houston,484
 Q3 2020,Los Angeles,361
+Q3 2020,Manhattan,245
+Q3 2020,Nashville,75
+Q3 2020,Northern New Jersey,129
+Q3 2020,Northern Virginia,152
+Q3 2020,Orange County,189
+Q3 2020,Philadelphia,75
 Q3 2020,Phoenix,204
+Q3 2020,Raleigh/Durham,61
+Q3 2020,Salt Lake City,30
 Q3 2020,San Diego,158
+Q3 2020,San Francisco,30
+Q3 2020,Seattle,118
+Q3 2020,South Bay/San Jose,68
+Q3 2020,South Florida,372
+Q3 2020,Southern Maryland,66
 Q3 2020,Tampa,171
+Q3 2020,Washington D.C.,108
 Q3 2021,Atlanta,349
 Q3 2021,Austin,191
 Q3 2021,Baltimore,174
 Q3 2021,Boston,354
+Q3 2021,Charlotte,115
+Q3 2021,Chicago,201
+Q3 2021,Chicago Suburbs,264
+Q3 2021,Dallas/Ft Worth,639
+Q3 2021,Denver,357
+Q3 2021,Detroit,155
 Q3 2021,Houston,654
 Q3 2021,Los Angeles,534
+Q3 2021,Manhattan,745
+Q3 2021,Nashville,112
+Q3 2021,Northern New Jersey,166
+Q3 2021,Northern Virginia,204
+Q3 2021,Orange County,303
 Q3 2021,Philadelphia,173
 Q3 2021,Phoenix,345
+Q3 2021,Raleigh/Durham,99
+Q3 2021,Salt Lake City,67
 Q3 2021,San Diego,263
 Q3 2021,San Francisco,147
 Q3 2021,Seattle,203
+Q3 2021,South Bay/San Jose,117
+Q3 2021,South Florida,518
+Q3 2021,Southern Maryland,112
 Q3 2021,Tampa,180
+Q3 2021,Washington D.C.,176
 Q3 2022,Atlanta,280
 Q3 2022,Austin,229
 Q3 2022,Baltimore,150
 Q3 2022,Boston,294
+Q3 2022,Charlotte,113
+Q3 2022,Chicago,186
+Q3 2022,Chicago Suburbs,248
+Q3 2022,Dallas/Ft Worth,624
+Q3 2022,Denver,311
+Q3 2022,Detroit,141
 Q3 2022,Houston,555
 Q3 2022,Los Angeles,605
+Q3 2022,Manhattan,623
 Q3 2022,Nashville,99
+Q3 2022,Northern New Jersey,206
+Q3 2022,Northern Virginia,230
+Q3 2022,Orange County,255
 Q3 2022,Philadelphia,165
 Q3 2022,Phoenix,274
+Q3 2022,Raleigh/Durham,97
+Q3 2022,Salt Lake City,83
 Q3 2022,San Diego,247
+Q3 2022,San Francisco,104
 Q3 2022,Seattle,203
+Q3 2022,South Bay/San Jose,134
+Q3 2022,South Florida,510
+Q3 2022,Southern Maryland,131
 Q3 2022,Tampa,189
+Q3 2022,Washington D.C.,166
 Q3 2023,Atlanta,297
 Q3 2023,Austin,153
 Q3 2023,Baltimore,141
 Q3 2023,Boston,271
+Q3 2023,Charlotte,141
+Q3 2023,Chicago,183
+Q3 2023,Chicago Suburbs,326
+Q3 2023,Dallas/Ft Worth,441
+Q3 2023,Denver,302
+Q3 2023,Detroit,108
 Q3 2023,Houston,487
 Q3 2023,Los Angeles,632
+Q3 2023,Manhattan,626
 Q3 2023,Nashville,124
+Q3 2023,Northern New Jersey,149
+Q3 2023,Northern Virginia,218
+Q3 2023,Orange County,320
 Q3 2023,Philadelphia,141
+Q3 2023,Phoenix,283
+Q3 2023,Raleigh/Durham,84
+Q3 2023,Salt Lake City,81
 Q3 2023,San Diego,209
+Q3 2023,San Francisco,93
 Q3 2023,Seattle,168
+Q3 2023,South Bay/San Jose,105
+Q3 2023,South Florida,436
+Q3 2023,Southern Maryland,81
 Q3 2023,Tampa,185
+Q3 2023,Washington D.C.,148
 Q3 2024,Atlanta,276
 Q3 2024,Austin,177
 Q3 2024,Baltimore,150
 Q3 2024,Boston,270
+Q3 2024,Charlotte,121
+Q3 2024,Chicago,195
+Q3 2024,Chicago Suburbs,220
+Q3 2024,Dallas/Ft Worth,572
+Q3 2024,Denver,319
+Q3 2024,Detroit,158
 Q3 2024,Houston,551
 Q3 2024,Los Angeles,586
+Q3 2024,Manhattan,740
+Q3 2024,Nashville,125
+Q3 2024,Northern New Jersey,205
+Q3 2024,Northern Virginia,235
+Q3 2024,Orange County,283
+Q3 2024,Philadelphia,139
 Q3 2024,Phoenix,261
+Q3 2024,Raleigh/Durham,95
+Q3 2024,Salt Lake City,81
 Q3 2024,San Diego,245
+Q3 2024,San Francisco,159
 Q3 2024,Seattle,214
+Q3 2024,South Bay/San Jose,159
+Q3 2024,South Florida,501
+Q3 2024,Southern Maryland,101
 Q3 2024,Tampa,194
+Q3 2024,Washington D.C.,156
+Q4 2018,Atlanta,316
+Q4 2018,Austin,178
+Q4 2018,Baltimore,154
+Q4 2018,Boston,357
+Q4 2018,Charlotte,109
+Q4 2018,Chicago,195
+Q4 2018,Chicago Suburbs,190
+Q4 2018,Dallas/Ft Worth,657
+Q4 2018,Denver,349
+Q4 2018,Detroit,151
+Q4 2018,Houston,695
+Q4 2018,Los Angeles,657
+Q4 2018,Manhattan,678
+Q4 2018,Nashville,84
+Q4 2018,Northern New Jersey,177
+Q4 2018,Northern Virginia,218
+Q4 2018,Orange County,256
+Q4 2018,Philadelphia,184
+Q4 2018,Phoenix,287
+Q4 2018,Raleigh/Durham,90
+Q4 2018,Salt Lake City,56
+Q4 2018,San Diego,214
+Q4 2018,San Francisco,168
+Q4 2018,Seattle,268
+Q4 2018,South Bay/San Jose,161
+Q4 2018,South Florida,359
+Q4 2018,Southern Maryland,111
+Q4 2018,Tampa,202
+Q4 2018,Washington D.C.,160
+Q4 2019,Atlanta,349
+Q4 2019,Austin,204
+Q4 2019,Baltimore,162
+Q4 2019,Boston,336
+Q4 2019,Charlotte,149
+Q4 2019,Chicago,257
+Q4 2019,Chicago Suburbs,221
+Q4 2019,Dallas/Ft Worth,712
+Q4 2019,Denver,369
+Q4 2019,Detroit,128
+Q4 2019,Houston,716
+Q4 2019,Los Angeles,668
+Q4 2019,Manhattan,684
+Q4 2019,Nashville,107
+Q4 2019,Northern New Jersey,173
+Q4 2019,Northern Virginia,297
+Q4 2019,Orange County,252
+Q4 2019,Philadelphia,215
+Q4 2019,Phoenix,260
+Q4 2019,Raleigh/Durham,96
+Q4 2019,Salt Lake City,63
+Q4 2019,San Diego,230
+Q4 2019,San Francisco,142
+Q4 2019,Seattle,195
+Q4 2019,South Bay/San Jose,171
+Q4 2019,South Florida,423
+Q4 2019,Southern Maryland,96
+Q4 2019,Tampa,177
+Q4 2019,Washington D.C.,168
 Q4 2020,Atlanta,180
 Q4 2020,Austin,98
 Q4 2020,Baltimore,135
 Q4 2020,Boston,204
+Q4 2020,Charlotte,71
+Q4 2020,Chicago,84
+Q4 2020,Chicago Suburbs,138
+Q4 2020,Dallas/Ft Worth,402
+Q4 2020,Denver,210
+Q4 2020,Detroit,94
 Q4 2020,Houston,356
 Q4 2020,Los Angeles,401
+Q4 2020,Manhattan,297
+Q4 2020,Nashville,55
+Q4 2020,Northern New Jersey,126
+Q4 2020,Northern Virginia,168
+Q4 2020,Orange County,205
 Q4 2020,Philadelphia,97
 Q4 2020,Phoenix,197
+Q4 2020,Raleigh/Durham,69
+Q4 2020,Salt Lake City,40
 Q4 2020,San Diego,157
+Q4 2020,San Francisco,35
 Q4 2020,Seattle,127
+Q4 2020,South Bay/San Jose,45
+Q4 2020,South Florida,301
+Q4 2020,Southern Maryland,70
+Q4 2020,Tampa,136
+Q4 2020,Washington D.C.,90
 Q4 2021,Atlanta,278
 Q4 2021,Austin,218
 Q4 2021,Baltimore,156
 Q4 2021,Boston,338
+Q4 2021,Charlotte,123
+Q4 2021,Chicago,198
+Q4 2021,Chicago Suburbs,211
+Q4 2021,Dallas/Ft Worth,591
+Q4 2021,Denver,411
+Q4 2021,Detroit,146
 Q4 2021,Houston,598
 Q4 2021,Los Angeles,625
+Q4 2021,Manhattan,697
+Q4 2021,Nashville,78
+Q4 2021,Northern New Jersey,155
+Q4 2021,Northern Virginia,211
+Q4 2021,Orange County,290
 Q4 2021,Philadelphia,197
 Q4 2021,Phoenix,246
+Q4 2021,Raleigh/Durham,87
+Q4 2021,Salt Lake City,61
 Q4 2021,San Diego,283
+Q4 2021,San Francisco,155
 Q4 2021,Seattle,218
+Q4 2021,South Bay/San Jose,116
+Q4 2021,South Florida,510
+Q4 2021,Southern Maryland,88
 Q4 2021,Tampa,196
+Q4 2021,Washington D.C.,170
 Q4 2022,Atlanta,243
 Q4 2022,Austin,167
 Q4 2022,Baltimore,146
 Q4 2022,Boston,321
+Q4 2022,Charlotte,118
+Q4 2022,Chicago,183
+Q4 2022,Chicago Suburbs,267
+Q4 2022,Dallas/Ft Worth,543
+Q4 2022,Denver,341
+Q4 2022,Detroit,115
 Q4 2022,Houston,463
 Q4 2022,Los Angeles,555
+Q4 2022,Manhattan,603
 Q4 2022,Nashville,75
+Q4 2022,Northern New Jersey,196
+Q4 2022,Northern Virginia,201
+Q4 2022,Orange County,242
 Q4 2022,Philadelphia,148
 Q4 2022,Phoenix,264
+Q4 2022,Raleigh/Durham,96
+Q4 2022,Salt Lake City,97
 Q4 2022,San Diego,205
 Q4 2022,San Francisco,112
 Q4 2022,Seattle,155
+Q4 2022,South Bay/San Jose,108
+Q4 2022,South Florida,423
+Q4 2022,Southern Maryland,93
 Q4 2022,Tampa,142
+Q4 2022,Washington D.C.,137
 Q4 2023,Atlanta,272
 Q4 2023,Austin,148
 Q4 2023,Baltimore,139
 Q4 2023,Boston,282
+Q4 2023,Charlotte,134
+Q4 2023,Chicago,159
+Q4 2023,Chicago Suburbs,216
+Q4 2023,Dallas/Ft Worth,480
+Q4 2023,Denver,319
+Q4 2023,Detroit,108
 Q4 2023,Houston,409
 Q4 2023,Los Angeles,499
+Q4 2023,Manhattan,624
 Q4 2023,Nashville,79
+Q4 2023,Northern New Jersey,174
+Q4 2023,Northern Virginia,202
+Q4 2023,Orange County,234
 Q4 2023,Philadelphia,138
 Q4 2023,Phoenix,227
+Q4 2023,Raleigh/Durham,99
+Q4 2023,Salt Lake City,52
 Q4 2023,San Diego,231
 Q4 2023,San Francisco,115
 Q4 2023,Seattle,168
+Q4 2023,South Bay/San Jose,105
+Q4 2023,South Florida,417
+Q4 2023,Southern Maryland,64
 Q4 2023,Tampa,224
+Q4 2023,Washington D.C.,99
 Q4 2024,Atlanta,242
 Q4 2024,Austin,186
 Q4 2024,Baltimore,151
 Q4 2024,Boston,235
+Q4 2024,Charlotte,130
+Q4 2024,Chicago,178
+Q4 2024,Chicago Suburbs,260
+Q4 2024,Dallas/Ft Worth,483
+Q4 2024,Denver,302
+Q4 2024,Detroit,100
 Q4 2024,Houston,552
 Q4 2024,Los Angeles,533
+Q4 2024,Manhattan,722
 Q4 2024,Nashville,80
+Q4 2024,Northern New Jersey,158
+Q4 2024,Northern Virginia,199
+Q4 2024,Orange County,260
 Q4 2024,Philadelphia,120
 Q4 2024,Phoenix,243
+Q4 2024,Raleigh/Durham,92
+Q4 2024,Salt Lake City,72
 Q4 2024,San Diego,207
 Q4 2024,San Francisco,159
+Q4 2024,Seattle,195
+Q4 2024,South Bay/San Jose,124
+Q4 2024,South Florida,506
+Q4 2024,Southern Maryland,107
 Q4 2024,Tampa,160
+Q4 2024,Washington D.C.,147
